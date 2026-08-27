@@ -1,1 +1,0 @@
-import{b as e}from"./dist-B7P67hxF.js";var t=e(`plus`,[[`path`,{d:`M5 12h14`,key:`1ays0h`}],[`path`,{d:`M12 5v14`,key:`s699le`}]]);export{t};

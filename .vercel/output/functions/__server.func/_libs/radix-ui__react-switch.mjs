@@ -1,8 +1,7 @@
 import { i as __toESM } from "../_runtime.mjs";
 import { u as require_react } from "./@floating-ui/react-dom+[...].mjs";
-import { E as useControllableState, N as useComposedRefs, O as createContextScope, P as require_jsx_runtime, k as Primitive } from "./@radix-ui/react-alert-dialog+[...].mjs";
+import { a as useControllableState, c as Primitive, f as useComposedRefs, i as useSize, p as require_jsx_runtime, s as createContextScope } from "./@radix-ui/react-checkbox+[...].mjs";
 import { t as composeEventHandlers } from "./radix-ui__primitive.mjs";
-import { r as useSize } from "./@radix-ui/react-checkbox+[...].mjs";
 //#region node_modules/@radix-ui/react-switch/dist/index.mjs
 var import_react = /* @__PURE__ */ __toESM(require_react(), 1);
 var import_jsx_runtime = require_jsx_runtime();
